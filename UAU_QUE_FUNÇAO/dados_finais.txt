@@ -1,0 +1,4 @@
+Nome: Ana, Idade: 28, Cidade: Curitiba
+Nome: João, Idade: 35, Cidade: São Paulo
+Nome: Maria, Idade: 22, Cidade: Belo Horizonte
+Nome: Pedro, Idade: 41, Cidade: Rio de Janeiro
